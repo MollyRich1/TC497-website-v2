@@ -414,7 +414,7 @@ section + section {
 }
 
 .about-text p {
-    font-size: 1.05rem;
+    font-size: 0.9rem;
     max-width: 62ch;
     margin-bottom: 1.25rem;
     color: var(--ink-soft);
@@ -509,7 +509,7 @@ section + section {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 2rem;
-    margin-top: 2rem;
+    margin-top: 0;
 }
 
 .project-card {
@@ -1099,7 +1099,7 @@ section {
 
 /* Native resume: denser than the rest of the portfolio, same type system */
 .resume .container {
-    max-width: 880px;
+    max-width: 960px;
 }
 
 .resume-compat-anchor {
@@ -1236,11 +1236,11 @@ h5.resume-role {
 
 .resume-copy {
     color: var(--ink-soft);
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     line-height: 1.45;
-    text-align: justify;
-    hyphens: auto;
-    -webkit-hyphens: auto;
+    text-align: left;
+    hyphens: none;
+    -webkit-hyphens: none;
     overflow-wrap: break-word;
     margin-bottom: 0;
 }
@@ -1253,11 +1253,11 @@ h5.resume-role {
 .resume-points li {
     margin-bottom: 0.32rem;
     color: var(--ink-soft);
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     line-height: 1.45;
-    text-align: justify;
-    hyphens: auto;
-    -webkit-hyphens: auto;
+    text-align: left;
+    hyphens: none;
+    -webkit-hyphens: none;
     overflow-wrap: break-word;
 }
 
@@ -1348,13 +1348,6 @@ h5.resume-role {
 
     .resume-points {
         margin-left: 1.05rem;
-    }
-
-    .resume-copy,
-    .resume-points li {
-        text-align: left;
-        hyphens: manual;
-        -webkit-hyphens: manual;
     }
 }
 

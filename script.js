@@ -190,7 +190,7 @@ if (!prefersReducedMotion && 'IntersectionObserver' in window) {
     });
 
     document.querySelectorAll(
-        '.project-card, .project-featured, .about-text, .contact-info, .contact-form, .involvement-card'
+        '.project-card, .about-text, .contact-info, .contact-form'
     ).forEach(el => {
         el.classList.add('reveal');
         observer.observe(el);
