@@ -414,7 +414,7 @@ section + section {
 }
 
 .about-text p {
-    font-size: 0.9rem;
+    font-size: 1rem;
     max-width: 62ch;
     margin-bottom: 1.25rem;
     color: var(--ink-soft);
